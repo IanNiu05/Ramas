@@ -41,6 +41,7 @@ public class Ramas extends JFrame {
 		setContentPane(contentPane);
 		
 		JButton btnSaludo = new JButton("Saludos");
+		btnSaludo.setBounds(135, 43, 69, 21);
 		btnSaludo.addActionListener(new ActionListener() {
 			public void actionPerformed(ActionEvent e) {
 				
@@ -48,7 +49,7 @@ public class Ramas extends JFrame {
 				
 			}
 		});
+		contentPane.setLayout(null);
 		contentPane.add(btnSaludo);
 	}
-
 }
